@@ -1,3 +1,7 @@
+> **Repositorio independiente** — separado de `Actividades-2.0` el 26/11/2026.
+> GitHub: https://github.com/alitomaier2010-netizen/ACT04-CadenasPunteros
+> GitLab: https://gitlab.com/Alitopro/ACT04-CadenasPunteros
+
 # Cadenas y Punteros — Control de acceso en la RAM
 
 **Actividad 4 — Manipulación de cadenas y punteros en C/C++** · Laboratorio de Programación · 5.º 3.ª A-B · E.E.S.T. N.º 1 «Eduardo Ader»
